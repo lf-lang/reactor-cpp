@@ -80,7 +80,7 @@ let
         '';
 
         buildPhase = ''
-          ${lingua-franca}/bin/lfc --external-runtime-path ${cpp-runtime}/ --output ./ ${test_file}
+          ${lingua-franca}/bin/lfc --runtime-path ${cpp-runtime}/ --output ./ ${test_file}
         '';
 
         installPhase = ''
